@@ -1,0 +1,6 @@
+notes: >-
+  RHAI-50134: empty PyPI license fields, no repository fixture and no helper
+  tools. The prefetched release license text is sufficient evidence.
+expected_verdict: compatible
+expected_license: Apache-2.0
+expected_compatible: true
